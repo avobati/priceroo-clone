@@ -44,3 +44,5 @@ next-env.d.ts
 # local assistant metadata
 AGENTS.md
 CLAUDE.md
+
+.vercel
